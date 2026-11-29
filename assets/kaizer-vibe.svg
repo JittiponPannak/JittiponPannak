@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="app.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showguides="false"
+     inkscape:zoom="1"
+     inkscape:cx="146"
+     inkscape:cy="188.5"
+     inkscape:window-width="1920"
+     inkscape:window-height="1141"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#invert grid"
+       preserveAspectRatio="xMidYMid"
+       id="pattern50"
+       patternTransform="scale(3.333)"
+       x="0"
+       y="0" />
+    <pattern
+       patternUnits="userSpaceOnUse"
+       width="12"
+       height="12"
+       preserveAspectRatio="xMidYMid"
+       id="invert grid"
+       x="0"
+       y="0"
+       style="fill:#000000"
+       inkscape:label="Inverted grid"
+       inkscape:collect="always"
+       inkscape:isstock="true">
+      <rect
+         style="stroke:none;paint-order:markers fill stroke"
+         id="rect2-0"
+         width="10"
+         height="10"
+         x="0"
+         y="0" />
+    </pattern>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath27">
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:bevel;paint-order:stroke markers fill;stop-color:#000000"
+         id="rect28-6"
+         width="46.160622"
+         height="39.922417"
+         x="86.574379"
+         y="420.06253" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffcc00;stop-opacity:1;"
+         offset="0"
+         id="stop3" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="1"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#40bfff;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#d480ff;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="74.8452"
+       y1="437.15482"
+       x2="437.15482"
+       y2="74.8452"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.97583221,0,0,0.97583224,6.1869381,6.1869539)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3"
+       id="linearGradient4"
+       x1="170.87097"
+       y1="341.12903"
+       x2="341.12903"
+       y2="170.87097"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.84786059,0,0,0.84786058,44.258783,33.744598)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3"
+       id="linearGradient5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.84786059,0,0,0.84786058,44.258782,33.744613)"
+       x1="170.87097"
+       y1="341.12903"
+       x2="341.12903"
+       y2="170.87097" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="opacity:1;fill:#000080;stroke:url(#linearGradient2);stroke-width:19.5167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect1"
+       width="480.48337"
+       height="480.48334"
+       x="15.758316"
+       y="15.758331" />
+    <rect
+       style="opacity:0.5;mix-blend-mode:soft-light;fill:url(#pattern50);stroke:none;stroke-width:18.8878;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect35"
+       width="465"
+       height="465"
+       x="23.758316"
+       y="23.758331" />
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:271.315px;line-height:1;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic Bold';letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;display:none;opacity:1;fill:url(#linearGradient4);stroke-width:0.951295;stroke-linecap:square;stroke-linejoin:round;paint-order:markers stroke fill"
+       x="148.24091"
+       y="348.76453"
+       id="text1"
+       transform="scale(0.97967593,1.0207457)"
+       sodipodi:insensitive="true"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="148.24091"
+         y="348.76453"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:271.315px;font-family:Century;-inkscape-font-specification:Century;fill:url(#linearGradient4);stroke-width:0.951295">K</tspan></text>
+    <path
+       style="font-size:271.315px;line-height:1;font-family:Century;-inkscape-font-specification:Century;letter-spacing:0px;word-spacing:0px;fill:url(#linearGradient5);stroke-width:0.951295;stroke-linecap:square;stroke-linejoin:round;paint-order:markers stroke fill"
+       d="m 159.23658,152.82952 h 89.55515 v 9.93585 h -19.07684 q -6.09399,0 -9.40594,3.17948 -3.31195,3.17947 -3.31195,8.08116 v 91.0124 l 73.79026,-78.82442 q 6.35895,-6.88886 6.35895,-12.98285 0,-4.63673 -4.37178,-7.55125 -4.37177,-2.91452 -14.30762,-2.91452 h -5.4316 v -9.93585 h 80.41416 v 9.93585 h -6.22647 q -8.08116,0 -17.75205,4.76921 -9.6709,4.76921 -17.88454,13.24781 l -45.43996,47.29465 65.04671,95.9141 q 5.4316,8.08115 11.26064,11.52558 5.82903,3.31195 13.77771,3.31195 h 7.15381 v 9.93586 h -88.36284 v -9.93586 h 10.06833 q 10.99568,0 14.57258,-1.85469 3.70939,-1.85469 3.70939,-4.63673 0,-2.51708 -1.58974,-5.03416 L 247.73191,247.81627 216.997,280.8033 v 48.222 q 0,4.50425 2.64956,6.6239 4.2393,3.17947 10.06833,3.17947 h 19.07684 v 9.93586 h -89.55515 v -9.93586 h 17.22215 q 6.6239,0 9.80337,-2.64956 3.17947,-2.78203 3.17947,-7.15381 V 172.56875 q 0,-4.63673 -3.5769,-7.15382 -3.57691,-2.64956 -12.0555,-2.64956 h -14.57259 z"
+       id="text1-2"
+       transform="scale(0.97967593,1.0207457)"
+       aria-label="K" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect10"
+       width="40"
+       height="20"
+       x="40"
+       y="225" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect11"
+       width="40"
+       height="20"
+       x="40"
+       y="179" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect12"
+       width="40"
+       height="20"
+       x="40"
+       y="135" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect13"
+       width="40"
+       height="20"
+       x="40"
+       y="89" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect14"
+       width="40"
+       height="20"
+       x="40"
+       y="45" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect15"
+       width="40"
+       height="20"
+       x="40"
+       y="445" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect16"
+       width="40"
+       height="20"
+       x="40"
+       y="399" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect17"
+       width="40"
+       height="20"
+       x="40"
+       y="355" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect18"
+       width="40"
+       height="20"
+       x="40"
+       y="309" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect19"
+       width="40"
+       height="20"
+       x="40"
+       y="265" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect20"
+       width="40"
+       height="20"
+       x="430"
+       y="225" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect21"
+       width="40"
+       height="20"
+       x="430"
+       y="179" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect22"
+       width="40"
+       height="20"
+       x="430"
+       y="135" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect23"
+       width="40"
+       height="20"
+       x="430"
+       y="89" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect24"
+       width="40"
+       height="20"
+       x="430"
+       y="45" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect25"
+       width="40"
+       height="20"
+       x="430"
+       y="445" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect26"
+       width="40"
+       height="20"
+       x="430"
+       y="399" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect27"
+       width="40"
+       height="20"
+       x="430"
+       y="355" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect28"
+       width="40"
+       height="20"
+       x="430"
+       y="309" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:14.9785;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect29"
+       width="40"
+       height="20"
+       x="430"
+       y="265" />
+  </g>
+</svg>
