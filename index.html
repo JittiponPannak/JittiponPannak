@@ -114,11 +114,34 @@
 
                 <!-- Project 1: VibeQuickPDF -->
                 <article class="project-card">
-                    <div class="project-card__media project-card__media--portrait" data-gallery="vibequickpdf">
-                        <img class="project-card__img project-card__img--portrait" src="./assets/vibe-pdf-home-0.png"
-                            alt="หน้าจอหลักของแอป VibeQuickPDF บน Android"
-                            data-lightbox-src="./assets/vibe-pdf-home-0.png"
-                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลักบน Android">
+                    <div class="project-card__media project-card__media--portrait project-card__media--stack"
+                        data-gallery="vibequickpdf">
+                        <div class="project-card__stack" role="group" aria-label="ภาพหน้าจอหลักของแอป VibeQuickPDF">
+                            <button type="button" class="project-card__stack-card is-front" data-stack-card="0"
+                                data-lightbox-src="./assets/vibe-pdf-home-0.png"
+                                data-lightbox-alt="หน้าจอหลักของแอป VibeQuickPDF บน Android"
+                                data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Standard Mode)"
+                                aria-label="ดูภาพหน้าจอหลัก VibeQuickPDF (Standard Mode)">
+                                <img class="project-card__img project-card__img--portrait"
+                                    src="./assets/vibe-pdf-home-0.png"
+                                    alt="หน้าจอหลักของแอป VibeQuickPDF บน Android">
+                            </button>
+                            <button type="button" class="project-card__stack-card" data-stack-card="1"
+                                data-lightbox-src="./assets/vibe-pdf-home-1.png"
+                                data-lightbox-alt="หน้าจอหลักของแอป VibeQuickPDF โหมด Simple Mode บน Android"
+                                data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Simple Mode)"
+                                aria-label="ดูภาพหน้าจอหลัก VibeQuickPDF (Simple Mode)">
+                                <img class="project-card__img project-card__img--portrait"
+                                    src="./assets/vibe-pdf-home-1.png"
+                                    alt="หน้าจอหลักของแอป VibeQuickPDF โหมด Simple Mode บน Android">
+                            </button>
+                        </div>
+                        <div class="project-card__switcher" role="group" aria-label="สลับการ์ดหน้าจอหลัก VibeQuickPDF">
+                            <button type="button" class="project-card__switch-btn is-active"
+                                data-stack-target="0">Standard</button>
+                            <button type="button" class="project-card__switch-btn"
+                                data-stack-target="1">Simple Mode</button>
+                        </div>
                     </div>
                     <div class="project-card__content">
                         <div class="project-card__header">
@@ -152,13 +175,13 @@
                 <!-- Project 2: KaizerVibe & KaizerVault -->
                 <article class="project-card">
                     <div class="project-card__media" data-gallery="kaizervibe">
-                        <img class="project-card__img" src="./assets/kaizer-vibe-main-window.png"
+                        <img class="project-card__img" src="./assets/kaizer-vibe-main-window.webp"
                             alt="หน้าต่างโปรแกรมตัดต่อวิดีโอ KaizerVibe"
-                            data-lightbox-src="./assets/kaizer-vibe-main-window.png"
+                            data-lightbox-src="./assets/kaizer-vibe-main-window.webp"
                             data-lightbox-caption="KaizerVibe — หน้าต่างโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อป">
                         <div class="project-card__switcher" role="group" aria-label="สลับภาพตัวอย่าง KaizerVibe">
                             <button type="button" class="project-card__switch-btn is-active"
-                                data-src="./assets/kaizer-vibe-main-window.png"
+                                data-src="./assets/kaizer-vibe-main-window.webp"
                                 data-alt="หน้าต่างโปรแกรมตัดต่อวิดีโอ KaizerVibe"
                                 data-caption="KaizerVibe — หน้าต่างโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อป">หน้าต่างหลัก</button>
                             <button type="button" class="project-card__switch-btn"
@@ -285,28 +308,28 @@
             <div class="resume__entries">
                 <div class="resume__entry">
                     <div class="resume__entry-left">
-                        <strong>โรงเรียนธัญวิทย์</strong>
-                    </div>
-                    <div class="resume__entry-right">
-                        <span class="resume__badge">ป.1 - 6</span>
+                        <div class="resume__entry-heading">
+                            <span class="resume__badge">ประถมศึกษา</span>
+                            <strong>โรงเรียนธัญวิทย์</strong>
+                        </div>
                     </div>
                 </div>
                 <div class="resume__entry">
                     <div class="resume__entry-left">
-                        <strong>โรงเรียนปทุมวิไล</strong>
+                        <div class="resume__entry-heading">
+                            <span class="resume__badge">มัธยมศึกษา</span>
+                            <strong>โรงเรียนปทุมวิไล</strong>
+                        </div>
                         <span>โครงการห้องเรียนพิเศษ MEP &amp; ICEP</span>
                     </div>
-                    <div class="resume__entry-right">
-                        <span class="resume__badge">ม.1 - 6</span>
-                    </div>
                 </div>
                 <div class="resume__entry">
                     <div class="resume__entry-left">
-                        <strong>มหาวิทยาลัยรังสิต</strong>
+                        <div class="resume__entry-heading">
+                            <span class="resume__badge">ปริญญาตรี</span>
+                            <strong>มหาวิทยาลัยรังสิต</strong>
+                        </div>
                         <span>สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี</span>
-                    </div>
-                    <div class="resume__entry-right">
-                        <span class="resume__badge">ปีที่ 4</span>
                     </div>
                 </div>
             </div>

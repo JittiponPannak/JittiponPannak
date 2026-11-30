@@ -184,6 +184,13 @@ body {
     gap: 0.1rem;
 }
 
+.resume__entry-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+}
+
 .resume__entry-left strong {
     font-size: 0.9rem;
     font-weight: 500;
@@ -252,12 +259,16 @@ body {
     transition: transform 0.25s ease;
 }
 
-.project-card__media:hover .project-card__img {
+.project-card__media:not(.project-card__media--stack):hover .project-card__img {
     transform: scale(1.015);
 }
 
 .project-card__media--portrait {
     padding: 0.75rem;
+}
+
+.project-card__media--stack {
+    padding: 0.9rem 0.75rem;
 }
 
 .project-card__img--portrait {
@@ -270,10 +281,102 @@ body {
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
 }
 
+/* ── Interactive Portrait Card Stack ── */
+.project-card__stack {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-card__stack-card {
+    position: absolute;
+    height: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    will-change: transform;
+}
+
+.project-card__stack-card:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+.project-card__stack-card .project-card__img--portrait {
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.11);
+    transition: box-shadow 0.32s ease, border-color 0.25s ease;
+}
+
+.project-card__stack-card[data-stack-card="0"] {
+    z-index: 1;
+    transform: translateX(-34%) rotate(-4deg) scale(0.93);
+    opacity: 0.9;
+}
+
+.project-card__stack-card[data-stack-card="1"] {
+    z-index: 1;
+    transform: translateX(34%) rotate(4deg) scale(0.93);
+    opacity: 0.9;
+}
+
+.project-card__stack-card[data-stack-card="0"].is-front {
+    z-index: 2;
+    transform: translateX(-22%) rotate(-2deg) scale(1);
+    opacity: 1;
+}
+
+.project-card__stack-card[data-stack-card="1"].is-front {
+    z-index: 2;
+    transform: translateX(22%) rotate(2deg) scale(1);
+    opacity: 1;
+}
+
+.project-card__stack:has(.project-card__stack-card:hover) .project-card__stack-card[data-stack-card="0"]:not(:hover),
+.project-card__stack:has(.project-card__stack-card:focus-visible) .project-card__stack-card[data-stack-card="0"]:not(:focus-visible) {
+    z-index: 1;
+    transform: translateX(-40%) rotate(-5deg) scale(0.92);
+    opacity: 0.85;
+}
+
+.project-card__stack:has(.project-card__stack-card:hover) .project-card__stack-card[data-stack-card="1"]:not(:hover),
+.project-card__stack:has(.project-card__stack-card:focus-visible) .project-card__stack-card[data-stack-card="1"]:not(:focus-visible) {
+    z-index: 1;
+    transform: translateX(40%) rotate(5deg) scale(0.92);
+    opacity: 0.85;
+}
+
+.project-card__stack-card[data-stack-card="0"]:hover,
+.project-card__stack-card[data-stack-card="0"]:focus-visible {
+    z-index: 3;
+    transform: translateX(-22%) translateY(-4px) rotate(0deg) scale(1.04);
+    opacity: 1;
+}
+
+.project-card__stack-card[data-stack-card="1"]:hover,
+.project-card__stack-card[data-stack-card="1"]:focus-visible {
+    z-index: 3;
+    transform: translateX(22%) translateY(-4px) rotate(0deg) scale(1.04);
+    opacity: 1;
+}
+
+.project-card__stack-card:hover .project-card__img--portrait,
+.project-card__stack-card:focus-visible .project-card__img--portrait {
+    border-color: #c4c4c0;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+}
+
 .project-card__switcher {
     position: absolute;
     right: 0.6rem;
     bottom: 0.6rem;
+    z-index: 5;
     display: inline-flex;
     gap: 0.25rem;
     padding: 0.2rem;
