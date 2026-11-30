@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style.css?v=2">
 </head>
 
 <body>
@@ -24,7 +24,8 @@
             <div class="resume__intro">
                 <h1 class="resume__name">จิตติภณ พานนาค</h1>
                 <p class="resume__title">Jittipon Pannak</p>
-                <p class="resume__sub">นักศึกษาชั้นปีที่ 4 · สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี · มหาวิทยาลัยรังสิต</p>
+                <p class="resume__sub" id="user-age" data-dob="2005-04-01">อายุ 21 ปี</p>
+                <p class="resume__sub">วิทยาการคอมพิวเตอร์ · มหาวิทยาลัยรังสิต</p>
             </div>
         </header>
 
@@ -33,25 +34,112 @@
         <!-- ── About ── -->
         <section class="resume__section">
             <h2 class="resume__section-title">เกี่ยวกับ</h2>
-            <p class="resume__body">
-                นาย จิตติภณ พานนาค เป็นนักศึกษาชั้นปีที่ 4 ณ สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี
-                คณะนวัตกรรมดิจิทัลเทคโนโลยี มหาวิทยาลัยรังสิต มีความสนใจในการพัฒนาซอฟต์แวร์
-                ทั้งในด้านเว็บ มือถือ และ Blockchain
-                <br><br>
-                ในเวลาว่าง ผมได้ศึกษาระบบและออกแบบ Prototype เกมใน <a href="https://godotengine.org/" target="_blank"
-                    rel="noopener noreferrer">Godot Engine</a>,
-                ศึกษาภาษาโปรแกรมมิ่งที่ผมสนใจ และฝึกใช้งานเครื่องมือ AI Agent ต่างๆ เช่น ChatGPT, Claude, Gemini, GitHub
-                Copilot เพื่อช่วยในการพัฒาซอฟต์แวร์ โดยเน้นการพึ่งพา AI Agent ให้พอประมาณ
-                และไม่มากจนเกินไป (ถึง AI และการ Vibe Coding กำลังมาแรง แต่ค่าใช้จ่ายของ Token
-                ที่สูงขึ้นทำให้การมีความรู้พื้นฐานนั้นสำคัญ)
-                <br><br>
-                ผมค่อนข้างมันใจในความสามารถทางด้วยภาษาอังกฤษของตนเอง ในระดับที่สามารถสื่อสารกับคนต่างชาติ และ
-                ทำงานกับชาวต่างชาติได้
-                <br><br>
-                สามารถติดต่อผมได้ที่เบอร์โทรศัพท์ 0993095171 หรือ ที่อีเมล jittiponpannak@gmail.com
-                <br><br>
-                ขอบคุณที่สละเวลาเข้ามาอ่านและพิจารณ
-            </p>
+            <div class="resume__about">
+                <p class="resume__body">
+                    กระผม <strong>นาย จิตติภณ พานนาค</strong> นักศึกษาชั้นปีที่ 4 สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี
+                    คณะนวัตกรรมดิจิทัลเทคโนโลยี มหาวิทยาลัยรังสิต มีความสนใจในการพัฒนาซอฟต์แวร์
+                    ทั้งด้านเว็บ แอปพลิเคชันมือถือ และ Blockchain
+                </p>
+
+                <p class="resume__body">
+                    ในเวลาว่าง ผมมักศึกษาระบบและออกแบบแอปพลิเคชันที่ตนเองอยากใช้งานจริง โดยนำ AI เข้ามาช่วยพัฒนา
+                    ควบคู่กับการทดลองสร้าง Prototype เกมใน <a href="https://godotengine.org/" target="_blank"
+                        rel="noopener noreferrer">Godot Engine</a>
+                </p>
+
+                <div class="about-stacks">
+                    <div class="about-stack-card">
+                        <div class="about-stack-card__header">
+                            <span class="about-stack-card__dot about-stack-card__dot--solid" aria-hidden="true"></span>
+                            <span class="about-stack-card__label">เขียนโค้ดด้วยตนเอง</span>
+                        </div>
+                        <div class="about-stack-card__cols">
+                            <span>ภาษา</span>
+                            <span></span>
+                            <span>เฟรมเวิร์ก</span>
+                        </div>
+                        <div class="about-stack-card__rows">
+                            <div class="about-stack-row">
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--lang">TypeScript</span>
+                                    <span class="stack-chip stack-chip--lang">JavaScript</span>
+                                </div>
+                                <span class="about-stack-row__arrow" aria-hidden="true">→</span>
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--fw">Next.js</span>
+                                </div>
+                            </div>
+                            <div class="about-stack-row">
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--lang">Dart</span>
+                                </div>
+                                <span class="about-stack-row__arrow" aria-hidden="true">→</span>
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--fw">Flutter</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stack-card">
+                        <div class="about-stack-card__header">
+                            <span class="about-stack-card__dot about-stack-card__dot--ring" aria-hidden="true"></span>
+                            <span class="about-stack-card__label">พัฒนาร่วมกับ AI</span>
+                        </div>
+                        <div class="about-stack-card__cols">
+                            <span>ภาษา</span>
+                            <span></span>
+                            <span>เฟรมเวิร์ก</span>
+                        </div>
+                        <div class="about-stack-card__rows">
+                            <div class="about-stack-row">
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--lang">Python</span>
+                                </div>
+                                <span class="about-stack-row__arrow" aria-hidden="true">→</span>
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--fw">PySide6</span>
+                                </div>
+                            </div>
+                            <div class="about-stack-row">
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--lang">Rust</span>
+                                </div>
+                                <span class="about-stack-row__arrow" aria-hidden="true">→</span>
+                                <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--fw">gpui-kit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="resume__body">
+                    ผมยังคงศึกษาภาษาโปรแกรมมิ่งที่สนใจและฝึกใช้งานเครื่องมือ AI Agent ต่าง ๆ เช่น ChatGPT, Claude,
+                    Gemini และ GitHub Copilot โดยเน้นการพึ่งพา AI อย่างพอเหมาะ ถึงแม้การ Vibe Coding กำลังมาแรง
+                    แต่ความเข้าใจพื้นฐานและโค้ดด้วยตนเองยังคงสำคัญทั้งต่อคุณภาพงานและการควบคุมค่าใช้จ่ายของ Token (Token
+                    Efficiency)
+                </p>
+
+                <p class="resume__body">
+                    ด้านภาษาอังกฤษ ผมสามารถสื่อสารและทำงานร่วมกับชาวต่างชาติได้อย่างมั่นใจ
+                </p>
+
+                <div class="about-contact">
+                    <a class="about-contact__link" href="tel:0993095171">
+                        <span class="about-contact__label">โทร</span>
+                        <span>099-309-5171</span>
+                    </a>
+                    <a class="about-contact__link" href="mailto:jittiponpannak@gmail.com">
+                        <span class="about-contact__label">อีเมล</span>
+                        <span>jittiponpannak@gmail.com</span>
+                    </a>
+                </div>
+
+                <p class="resume__body resume__body--closing">
+                    ขอบคุณที่สละเวลาเข้ามาอ่านและพิจารณาครับ
+                </p>
+            </div>
         </section>
 
         <hr class="resume__divider">
@@ -114,34 +202,16 @@
 
                 <!-- Project 1: VibeQuickPDF -->
                 <article class="project-card">
-                    <div class="project-card__media project-card__media--portrait project-card__media--stack"
+                    <div class="project-card__media project-card__media--portrait project-card__media--dual"
                         data-gallery="vibequickpdf">
-                        <div class="project-card__stack" role="group" aria-label="ภาพหน้าจอหลักของแอป VibeQuickPDF">
-                            <button type="button" class="project-card__stack-card is-front" data-stack-card="0"
-                                data-lightbox-src="./assets/vibe-pdf-home-0.png"
-                                data-lightbox-alt="หน้าจอหลักของแอป VibeQuickPDF บน Android"
-                                data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Standard Mode)"
-                                aria-label="ดูภาพหน้าจอหลัก VibeQuickPDF (Standard Mode)">
-                                <img class="project-card__img project-card__img--portrait"
-                                    src="./assets/vibe-pdf-home-0.png"
-                                    alt="หน้าจอหลักของแอป VibeQuickPDF บน Android">
-                            </button>
-                            <button type="button" class="project-card__stack-card" data-stack-card="1"
-                                data-lightbox-src="./assets/vibe-pdf-home-1.png"
-                                data-lightbox-alt="หน้าจอหลักของแอป VibeQuickPDF โหมด Simple Mode บน Android"
-                                data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Simple Mode)"
-                                aria-label="ดูภาพหน้าจอหลัก VibeQuickPDF (Simple Mode)">
-                                <img class="project-card__img project-card__img--portrait"
-                                    src="./assets/vibe-pdf-home-1.png"
-                                    alt="หน้าจอหลักของแอป VibeQuickPDF โหมด Simple Mode บน Android">
-                            </button>
-                        </div>
-                        <div class="project-card__switcher" role="group" aria-label="สลับการ์ดหน้าจอหลัก VibeQuickPDF">
-                            <button type="button" class="project-card__switch-btn is-active"
-                                data-stack-target="0">Standard</button>
-                            <button type="button" class="project-card__switch-btn"
-                                data-stack-target="1">Simple Mode</button>
-                        </div>
+                        <img class="project-card__img project-card__img--portrait" src="./assets/vibe-pdf-home-0.png"
+                            alt="หน้าจอหลักของแอป VibeQuickPDF (Standard Mode) บน Android"
+                            data-lightbox-src="./assets/vibe-pdf-home-0.png"
+                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Standard Mode)">
+                        <img class="project-card__img project-card__img--portrait" src="./assets/vibe-pdf-home-1.png"
+                            alt="หน้าจอหลักของแอป VibeQuickPDF (Simple Mode) บน Android"
+                            data-lightbox-src="./assets/vibe-pdf-home-1.png"
+                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Simple Mode)">
                     </div>
                     <div class="project-card__content">
                         <div class="project-card__header">
@@ -305,34 +375,28 @@
         <!-- ── Education ── -->
         <section class="resume__section">
             <h2 class="resume__section-title">การศึกษา</h2>
-            <div class="resume__entries">
-                <div class="resume__entry">
-                    <div class="resume__entry-left">
-                        <div class="resume__entry-heading">
-                            <span class="resume__badge">ประถมศึกษา</span>
-                            <strong>โรงเรียนธัญวิทย์</strong>
-                        </div>
+            <ol class="education-list">
+                <li class="education-item">
+                    <span class="education-item__stage">ประถมศึกษา</span>
+                    <div class="education-item__body">
+                        <strong class="education-item__school">โรงเรียนธัญวิทย์</strong>
                     </div>
-                </div>
-                <div class="resume__entry">
-                    <div class="resume__entry-left">
-                        <div class="resume__entry-heading">
-                            <span class="resume__badge">มัธยมศึกษา</span>
-                            <strong>โรงเรียนปทุมวิไล</strong>
-                        </div>
-                        <span>โครงการห้องเรียนพิเศษ MEP &amp; ICEP</span>
+                </li>
+                <li class="education-item">
+                    <span class="education-item__stage">มัธยมศึกษา</span>
+                    <div class="education-item__body">
+                        <strong class="education-item__school">โรงเรียนปทุมวิไล</strong>
+                        <span class="education-item__detail">โครงการห้องเรียนพิเศษ MEP &amp; ICEP</span>
                     </div>
-                </div>
-                <div class="resume__entry">
-                    <div class="resume__entry-left">
-                        <div class="resume__entry-heading">
-                            <span class="resume__badge">ปริญญาตรี</span>
-                            <strong>มหาวิทยาลัยรังสิต</strong>
-                        </div>
-                        <span>สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี</span>
+                </li>
+                <li class="education-item education-item--current">
+                    <span class="education-item__stage">ปริญญาตรี</span>
+                    <div class="education-item__body">
+                        <strong class="education-item__school">มหาวิทยาลัยรังสิต</strong>
+                        <span class="education-item__detail">สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี</span>
                     </div>
-                </div>
-            </div>
+                </li>
+            </ol>
         </section>
 
     </main>
@@ -353,7 +417,7 @@
         </figure>
     </div>
 
-    <script src="script.js" defer></script>
+    <script src="script.js?v=2" defer></script>
 
 </body>
 
