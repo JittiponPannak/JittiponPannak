@@ -2,7 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
 
 /* ── Reset ── */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -10,17 +12,17 @@
 
 /* ── Tokens ── */
 :root {
-    --color-bg:       #fafaf9;
-    --color-surface:  #ffffff;
-    --color-border:   #e5e5e4;
-    --color-text:     #1c1c1a;
-    --color-muted:    #737370;
-    --color-accent:   #18181b;
-    --color-dot:      #a1a1aa;
+    --color-bg: #fafaf9;
+    --color-surface: #ffffff;
+    --color-border: #e5e5e4;
+    --color-text: #1c1c1a;
+    --color-muted: #737370;
+    --color-accent: #18181b;
+    --color-dot: #a1a1aa;
 
-    --font:           'Inter', system-ui, sans-serif;
-    --max-width:      680px;
-    --radius:         4px;
+    --font: 'Inter', system-ui, sans-serif;
+    --max-width: 680px;
+    --radius: 4px;
 }
 
 /* ── Base ── */
@@ -91,6 +93,44 @@ body {
     font-size: 0.85rem;
     color: var(--color-muted);
     font-weight: 300;
+}
+
+.lang-switch {
+    margin-left: auto;
+    align-self: flex-start;
+    display: inline-flex;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.lang-switch__btn {
+    border: none;
+    background-color: transparent;
+    color: var(--color-muted);
+    font-family: var(--font);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    padding: 0.3rem 0.58rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-switch__btn+.lang-switch__btn {
+    border-left: 1px solid var(--color-border);
+}
+
+.lang-switch__btn:hover {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+}
+
+.lang-switch__btn.is-active {
+    background-color: var(--color-accent);
+    color: var(--color-surface);
 }
 
 /* ── Divider ── */
@@ -460,10 +500,69 @@ body {
 }
 
 /* ── Projects Showcase ── */
+.resume__section-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.project-filter {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.project-filter__btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.42rem 0.65rem;
+    border: none;
+    border-bottom: 1px solid var(--color-border);
+    background-color: transparent;
+    color: var(--color-muted);
+    font-family: var(--font);
+    font-size: 0.78rem;
+    font-weight: 400;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.project-filter__btn:last-child {
+    border-bottom: none;
+}
+
+.project-filter__btn:hover {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+}
+
+.project-filter__btn.is-active {
+    background-color: var(--color-accent);
+    color: var(--color-surface);
+    font-weight: 500;
+}
+
+.project-filter__count {
+    font-size: 0.7rem;
+    font-variant-numeric: tabular-nums;
+    opacity: 0.75;
+}
+
 .resume__projects {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+}
+
+.project-card[hidden] {
+    display: none;
 }
 
 .project-card {
@@ -504,6 +603,14 @@ body {
 
 .project-card__media--portrait {
     padding: 0.75rem;
+}
+
+.project-card__media--contain {
+    background-color: #1b1d26;
+}
+
+.project-card__img--contain {
+    object-fit: contain;
 }
 
 .project-card__media--dual {
@@ -738,9 +845,16 @@ body {
     }
 
     .resume__header {
+        position: relative;
         flex-direction: column;
         align-items: flex-start;
         gap: 1.25rem;
+    }
+
+    .lang-switch {
+        position: absolute;
+        top: 0;
+        right: 0;
     }
 
     .resume__section {
@@ -750,6 +864,14 @@ body {
 
     .resume__section-title {
         padding-top: 0;
+    }
+
+    .resume__section-aside {
+        margin-bottom: 0.25rem;
+    }
+
+    .project-filter {
+        max-width: 200px;
     }
 
     .about-stacks {

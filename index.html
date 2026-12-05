@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="style.css?v=2">
+    <link rel="stylesheet" type="text/css" href="style.css?v=5">
 </head>
 
 <body>
@@ -22,10 +22,15 @@
         <header class="resume__header">
             <img class="resume__avatar" src="./assets/jittipon_rsu.jpg" alt="Photo of Jittipon Pannak">
             <div class="resume__intro">
-                <h1 class="resume__name">จิตติภณ พานนาค</h1>
-                <p class="resume__title">Jittipon Pannak</p>
+                <h1 class="resume__name" data-i18n="header.name">จิตติภณ พานนาค</h1>
+                <p class="resume__title" data-i18n="header.title">Jittipon Pannak</p>
                 <p class="resume__sub" id="user-age" data-dob="2005-04-01">อายุ 21 ปี</p>
-                <p class="resume__sub">วิทยาการคอมพิวเตอร์ · มหาวิทยาลัยรังสิต</p>
+                <p class="resume__sub" data-i18n="header.sub">วิทยาการคอมพิวเตอร์ · มหาวิทยาลัยรังสิต</p>
+            </div>
+            <div class="lang-switch" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-switch__btn is-active" data-lang-btn="th"
+                    aria-pressed="true">TH</button>
+                <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="false">EN</button>
             </div>
         </header>
 
@@ -33,15 +38,15 @@
 
         <!-- ── About ── -->
         <section class="resume__section">
-            <h2 class="resume__section-title">เกี่ยวกับ</h2>
+            <h2 class="resume__section-title" data-i18n="section.about">เกี่ยวกับ</h2>
             <div class="resume__about">
-                <p class="resume__body">
+                <p class="resume__body" data-i18n-html="about.p1">
                     กระผม <strong>นาย จิตติภณ พานนาค</strong> นักศึกษาชั้นปีที่ 4 สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี
                     คณะนวัตกรรมดิจิทัลเทคโนโลยี มหาวิทยาลัยรังสิต มีความสนใจในการพัฒนาซอฟต์แวร์
                     ทั้งด้านเว็บ แอปพลิเคชันมือถือ และ Blockchain
                 </p>
 
-                <p class="resume__body">
+                <p class="resume__body" data-i18n-html="about.p2">
                     ในเวลาว่าง ผมมักศึกษาระบบและออกแบบแอปพลิเคชันที่ตนเองอยากใช้งานจริง โดยนำ AI เข้ามาช่วยพัฒนา
                     ควบคู่กับการทดลองสร้าง Prototype เกมใน <a href="https://godotengine.org/" target="_blank"
                         rel="noopener noreferrer">Godot Engine</a>
@@ -51,12 +56,12 @@
                     <div class="about-stack-card">
                         <div class="about-stack-card__header">
                             <span class="about-stack-card__dot about-stack-card__dot--solid" aria-hidden="true"></span>
-                            <span class="about-stack-card__label">เขียนโค้ดด้วยตนเอง</span>
+                            <span class="about-stack-card__label" data-i18n="stack.manual">เขียนโค้ดด้วยตนเอง</span>
                         </div>
                         <div class="about-stack-card__cols">
-                            <span>ภาษา</span>
+                            <span data-i18n="stack.colLang">ภาษา</span>
                             <span></span>
-                            <span>เฟรมเวิร์ก</span>
+                            <span data-i18n="stack.colFw">เฟรมเวิร์ก</span>
                         </div>
                         <div class="about-stack-card__rows">
                             <div class="about-stack-row">
@@ -84,12 +89,12 @@
                     <div class="about-stack-card">
                         <div class="about-stack-card__header">
                             <span class="about-stack-card__dot about-stack-card__dot--ring" aria-hidden="true"></span>
-                            <span class="about-stack-card__label">พัฒนาร่วมกับ AI</span>
+                            <span class="about-stack-card__label" data-i18n="stack.ai">พัฒนาร่วมกับ AI</span>
                         </div>
                         <div class="about-stack-card__cols">
-                            <span>ภาษา</span>
+                            <span data-i18n="stack.colLang">ภาษา</span>
                             <span></span>
-                            <span>เฟรมเวิร์ก</span>
+                            <span data-i18n="stack.colFw">เฟรมเวิร์ก</span>
                         </div>
                         <div class="about-stack-card__rows">
                             <div class="about-stack-row">
@@ -107,6 +112,7 @@
                                 </div>
                                 <span class="about-stack-row__arrow" aria-hidden="true">→</span>
                                 <div class="about-stack-row__group">
+                                    <span class="stack-chip stack-chip--fw">GPUI</span>
                                     <span class="stack-chip stack-chip--fw">gpui-kit</span>
                                 </div>
                             </div>
@@ -114,29 +120,29 @@
                     </div>
                 </div>
 
-                <p class="resume__body">
+                <p class="resume__body" data-i18n="about.p3">
                     ผมยังคงศึกษาภาษาโปรแกรมมิ่งที่สนใจและฝึกใช้งานเครื่องมือ AI Agent ต่าง ๆ เช่น ChatGPT, Claude,
                     Gemini และ GitHub Copilot โดยเน้นการพึ่งพา AI อย่างพอเหมาะ ถึงแม้การ Vibe Coding กำลังมาแรง
                     แต่ความเข้าใจพื้นฐานและโค้ดด้วยตนเองยังคงสำคัญทั้งต่อคุณภาพงานและการควบคุมค่าใช้จ่ายของ Token (Token
                     Efficiency)
                 </p>
 
-                <p class="resume__body">
+                <p class="resume__body" data-i18n="about.p4">
                     ด้านภาษาอังกฤษ ผมสามารถสื่อสารและทำงานร่วมกับชาวต่างชาติได้อย่างมั่นใจ
                 </p>
 
                 <div class="about-contact">
                     <a class="about-contact__link" href="tel:0993095171">
-                        <span class="about-contact__label">โทร</span>
+                        <span class="about-contact__label" data-i18n="contact.phone">โทร</span>
                         <span>099-309-5171</span>
                     </a>
                     <a class="about-contact__link" href="mailto:jittiponpannak@gmail.com">
-                        <span class="about-contact__label">อีเมล</span>
+                        <span class="about-contact__label" data-i18n="contact.email">อีเมล</span>
                         <span>jittiponpannak@gmail.com</span>
                     </a>
                 </div>
 
-                <p class="resume__body resume__body--closing">
+                <p class="resume__body resume__body--closing" data-i18n="about.closing">
                     ขอบคุณที่สละเวลาเข้ามาอ่านและพิจารณาครับ
                 </p>
             </div>
@@ -146,48 +152,48 @@
 
         <!-- ── Skills ── -->
         <section class="resume__section">
-            <h2 class="resume__section-title">ทักษะ</h2>
+            <h2 class="resume__section-title" data-i18n="section.skills">ทักษะ</h2>
             <ul class="resume__skills">
                 <li class="resume__skill-item">
                     <span class="resume__skill-dot"></span>
                     <div>
                         <strong>Software Development</strong>
-                        <span>ออกแบบและเขียนซอฟต์แวร์</span>
+                        <span data-i18n="skill.software">ออกแบบและเขียนซอฟต์แวร์</span>
                     </div>
                 </li>
                 <li class="resume__skill-item">
                     <span class="resume__skill-dot"></span>
                     <div>
                         <strong>Mobile Development</strong>
-                        <span>แอปพลิเคชันมือถือ</span>
+                        <span data-i18n="skill.mobile">แอปพลิเคชันมือถือ</span>
                     </div>
                 </li>
                 <li class="resume__skill-item">
                     <span class="resume__skill-dot"></span>
                     <div>
                         <strong>Web Development</strong>
-                        <span>พัฒนาเว็บด้วย JavaScript &amp; TypeScript &amp; Next.js</span>
+                        <span data-i18n="skill.web">พัฒนาเว็บด้วย JavaScript &amp; TypeScript &amp; Next.js</span>
                     </div>
                 </li>
                 <li class="resume__skill-item">
                     <span class="resume__skill-dot"></span>
                     <div>
                         <strong>Line OA</strong>
-                        <span>สร้างและจัดการ Line Official Account</span>
+                        <span data-i18n="skill.lineoa">สร้างและจัดการ Line Official Account</span>
                     </div>
                 </li>
                 <li class="resume__skill-item">
                     <span class="resume__skill-dot"></span>
                     <div>
                         <strong>IoT / Arduino</strong>
-                        <span>เขียนโปรแกรมสำหรับอุปกรณ์ IoT ด้วย Arduino</span>
+                        <span data-i18n="skill.iot">เขียนโปรแกรมสำหรับอุปกรณ์ IoT ด้วย Arduino</span>
                     </div>
                 </li>
                 <li class="resume__skill-item">
                     <span class="resume__skill-dot"></span>
                     <div>
                         <strong>Blockchain / Solidity</strong>
-                        <span>พัฒนา Smart Contract บน Blockchain</span>
+                        <span data-i18n="skill.blockchain">พัฒนา Smart Contract บน Blockchain</span>
                     </div>
                 </li>
             </ul>
@@ -197,21 +203,43 @@
 
         <!-- ── Projects ── -->
         <section class="resume__section">
-            <h2 class="resume__section-title">ผลงาน</h2>
+            <div class="resume__section-aside">
+                <h2 class="resume__section-title" data-i18n="section.projects">ผลงาน</h2>
+                <div class="project-filter" role="group" aria-label="กรองผลงานตามภาษาโปรแกรม">
+                    <button type="button" class="project-filter__btn is-active" data-filter="all" aria-pressed="true">
+                        <span data-i18n="filter.all">ทั้งหมด</span>
+                        <span class="project-filter__count">4</span>
+                    </button>
+                    <button type="button" class="project-filter__btn" data-filter="dart" aria-pressed="false">
+                        <span>Dart</span>
+                        <span class="project-filter__count">1</span>
+                    </button>
+                    <button type="button" class="project-filter__btn" data-filter="rust" aria-pressed="false">
+                        <span>Rust</span>
+                        <span class="project-filter__count">2</span>
+                    </button>
+                    <button type="button" class="project-filter__btn" data-filter="python" aria-pressed="false">
+                        <span>Python</span>
+                        <span class="project-filter__count">1</span>
+                    </button>
+                </div>
+            </div>
             <div class="resume__projects">
 
                 <!-- Project 1: VibeQuickPDF -->
-                <article class="project-card">
+                <article class="project-card" data-lang="dart">
                     <div class="project-card__media project-card__media--portrait project-card__media--dual"
                         data-gallery="vibequickpdf">
                         <img class="project-card__img project-card__img--portrait" src="./assets/vibe-pdf-home-0.png"
                             alt="หน้าจอหลักของแอป VibeQuickPDF (Standard Mode) บน Android"
                             data-lightbox-src="./assets/vibe-pdf-home-0.png"
-                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Standard Mode)">
+                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Standard Mode)"
+                            data-i18n-caption="caption.vibepdf.0">
                         <img class="project-card__img project-card__img--portrait" src="./assets/vibe-pdf-home-1.png"
                             alt="หน้าจอหลักของแอป VibeQuickPDF (Simple Mode) บน Android"
                             data-lightbox-src="./assets/vibe-pdf-home-1.png"
-                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Simple Mode)">
+                            data-lightbox-caption="VibeQuickPDF — หน้าจอหลัก (Simple Mode)"
+                            data-i18n-caption="caption.vibepdf.1">
                     </div>
                     <div class="project-card__content">
                         <div class="project-card__header">
@@ -230,7 +258,7 @@
                                 <span>GitHub ↗</span>
                             </a>
                         </div>
-                        <p class="project-card__desc">
+                        <p class="project-card__desc" data-i18n="project.vibepdf.desc">
                             แอปพลิเคชันอรรถประโยชน์สำหรับ Android ที่ช่วยแปลงชุดรูปภาพเป็นไฟล์ PDF และไฟล์ ZIP
                             ได้อย่างรวดเร็ว รองรับการรับไฟล์ที่แชร์มาจากแอปอื่นโดยตรง จัดเรียงลำดับหน้า พรีวิวเอกสาร
                             และบันทึกลงในอุปกรณ์ทันที
@@ -243,17 +271,20 @@
                 </article>
 
                 <!-- Project 2: KaizerVibe & KaizerVault -->
-                <article class="project-card">
+                <article class="project-card" data-lang="rust">
                     <div class="project-card__media" data-gallery="kaizervibe">
                         <img class="project-card__img" src="./assets/kaizer-vibe-main-window.webp"
                             alt="หน้าต่างโปรแกรมตัดต่อวิดีโอ KaizerVibe"
                             data-lightbox-src="./assets/kaizer-vibe-main-window.webp"
-                            data-lightbox-caption="KaizerVibe — หน้าต่างโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อป">
+                            data-lightbox-caption="KaizerVibe — หน้าต่างโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อป"
+                            data-i18n-caption="caption.kaizervibe.main">
                         <div class="project-card__switcher" role="group" aria-label="สลับภาพตัวอย่าง KaizerVibe">
                             <button type="button" class="project-card__switch-btn is-active"
                                 data-src="./assets/kaizer-vibe-main-window.webp"
                                 data-alt="หน้าต่างโปรแกรมตัดต่อวิดีโอ KaizerVibe"
-                                data-caption="KaizerVibe — หน้าต่างโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อป">หน้าต่างหลัก</button>
+                                data-caption="KaizerVibe — หน้าต่างโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อป"
+                                data-i18n="switch.mainWindow"
+                                data-i18n-caption="caption.kaizervibe.main">หน้าต่างหลัก</button>
                             <button type="button" class="project-card__switch-btn"
                                 data-src="./assets/kaizer-vibe-splash.svg" data-alt="ภาพแบนเนอร์ KaizerVibe"
                                 data-caption="KaizerVibe — Splash Artwork">Splash</button>
@@ -275,7 +306,7 @@
                                 <span>GitHub ↗</span>
                             </a>
                         </div>
-                        <p class="project-card__desc">
+                        <p class="project-card__desc" data-i18n="project.kaizervibe.desc">
                             โปรแกรมตัดต่อวิดีโอแบบ Non-Linear (NLE) สำหรับเดสก์ท็อปที่เขียนด้วยภาษา Rust ใช้ UI
                             ที่เร่งความเร็วด้วย GPU พร้อมระบบ Compositing ผ่าน wgpu, การจัดการไทม์ไลน์, เอฟเฟกต์, Color
                             Grading, ซับไตเติล และปลั๊กอิน WASM (ส่วน KaizerVault กำลังอยู่ในแผนพัฒนา)
@@ -287,22 +318,64 @@
                     </div>
                 </article>
 
-                <!-- Project 3: Colorlay Studio -->
-                <article class="project-card">
+                <!-- Project 3: docs-4-agent -->
+                <article class="project-card" data-lang="rust">
+                    <div class="project-card__media project-card__media--contain">
+                        <img class="project-card__img project-card__img--contain" src="./assets/docs-4-agent-main.png"
+                            alt="หน้าต่างหลักของโปรแกรม docs-4-agent" data-lightbox-src="./assets/docs-4-agent-main.png"
+                            data-lightbox-caption="docs-4-agent — หน้าต่างแอปพลิเคชันรวมเอกสารสำหรับ AI Agent"
+                            data-i18n-caption="caption.docs4agent.main">
+                    </div>
+                    <div class="project-card__content">
+                        <div class="project-card__header">
+                            <div class="project-card__title-group">
+                                <img class="project-card__icon" src="./assets/docs-4-agent-icon.svg"
+                                    alt="docs-4-agent icon">
+                                <h3 class="project-card__title">docs-4-agent</h3>
+                            </div>
+                            <a class="project-card__link" href="https://github.com/JittiponPannak/docs-4-agent"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="ดูซอร์สโค้ด docs-4-agent บน GitHub">
+                                <svg class="project-card__github-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                    <path fill="currentColor"
+                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+                                </svg>
+                                <span>GitHub ↗</span>
+                            </a>
+                        </div>
+                        <p class="project-card__desc" data-i18n="project.docs4agent.desc">
+                            แอปเดสก์ท็อปและ Headless CLI แบบออฟไลน์ที่เขียนด้วย Rust และ GPUI
+                            สำหรับรวมไฟล์เอกสารและซอร์สโค้ดตามลำดับที่กำหนดให้เป็นไฟล์เดียวในรูปแบบ .docx, .md หรือ
+                            .xml รองรับการลากวางไฟล์หรือโฟลเดอร์ (เคารพ .gitignore) จัดเรียงลำดับไฟล์
+                            บันทึกการตั้งค่าใน docmerge.json และสรุปจำนวนคำ/โทเค็น —
+                            พัฒนาขึ้นเพื่อส่งต่อบริบทโปรเจกต์ให้ LLM และ AI Agent
+                        </p>
+                        <div class="project-card__meta">
+                            <span class="resume__badge">Rust + GPUI</span>
+                            <span class="resume__badge resume__badge--outline">Hobby Project</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Colorlay Studio -->
+                <article class="project-card" data-lang="python">
                     <div class="project-card__media" data-gallery="colorlay">
                         <img class="project-card__img" src="./assets/colorlay-main-window.png"
                             alt="หน้าต่างหลักของโปรแกรม Colorlay Studio"
                             data-lightbox-src="./assets/colorlay-main-window.png"
-                            data-lightbox-caption="Colorlay Studio — หน้าต่างสตูดิโอหลัก">
+                            data-lightbox-caption="Colorlay Studio — หน้าต่างสตูดิโอหลัก"
+                            data-i18n-caption="caption.colorlay.main">
                         <div class="project-card__switcher" role="group" aria-label="สลับภาพตัวอย่าง Colorlay Studio">
                             <button type="button" class="project-card__switch-btn is-active"
                                 data-src="./assets/colorlay-main-window.png"
                                 data-alt="หน้าต่างหลักของโปรแกรม Colorlay Studio"
-                                data-caption="Colorlay Studio — หน้าต่างสตูดิโอหลัก">Studio UI</button>
+                                data-caption="Colorlay Studio — หน้าต่างสตูดิโอหลัก"
+                                data-i18n-caption="caption.colorlay.main">Studio UI</button>
                             <button type="button" class="project-card__switch-btn"
                                 data-src="./assets/colorlay-difference.png"
                                 data-alt="ตารางเปรียบเทียบสี Colorlay Comparison Table"
-                                data-caption="Colorlay Studio — ตารางเปรียบเทียบโทนสี (Compare 5)">Compare
+                                data-caption="Colorlay Studio — ตารางเปรียบเทียบโทนสี (Compare 5)"
+                                data-i18n-caption="caption.colorlay.diff">Compare
                                 Matrix</button>
                         </div>
                     </div>
@@ -321,7 +394,7 @@
                                 <span>GitHub ↗</span>
                             </a>
                         </div>
-                        <p class="project-card__desc">
+                        <p class="project-card__desc" data-i18n="project.colorlay.desc">
                             โปรแกรมเดสก์ท็อปสำหรับสร้างฟุตเทจวิดีโอ Ken Burns จากชุดภาพนิ่ง พร้อมระบบปรับเลเยอร์โทนสี
                             (Colorlay) เอฟเฟกต์แบบซ้อนชั้น ตารางพรีวิวเปรียบเทียบหลายโทนสี
                             และคิวเรนเดอร์แบบเร่งความเร็วด้วย GPU — พัฒนาขึ้นเพื่อใช้งานจริงในบริษัทระหว่างการฝึกงาน
@@ -340,15 +413,15 @@
 
         <!-- ── AI Proficiency ── -->
         <section class="resume__section">
-            <h2 class="resume__section-title">ทักษะด้าน AI</h2>
+            <h2 class="resume__section-title" data-i18n="section.ai">ทักษะด้าน AI</h2>
             <div class="resume__entries">
                 <div class="resume__entry">
                     <div class="resume__entry-left">
                         <strong>Gemini Pro</strong>
-                        <span>ประยุกต์ใช้ AI Agent ร่วมกับการพัฒนาซอฟต์แวร์จริง</span>
+                        <span data-i18n="ai.subtitle">ประยุกต์ใช้ AI Agent ร่วมกับการพัฒนาซอฟต์แวร์จริง</span>
                     </div>
                     <div class="resume__entry-right">
-                        <span class="resume__badge">3 เดือน</span>
+                        <span class="resume__badge" data-i18n="ai.duration">3 เดือน</span>
                     </div>
                 </div>
                 <ul class="resume__skills">
@@ -356,14 +429,22 @@
                         <span class="resume__skill-dot"></span>
                         <div>
                             <strong>Gemini 3.1 Pro &amp; Flash 3.8</strong>
-                            <span>ใช้ร่วมพัฒนาโปรเจกต์ VibeQuickPDF</span>
+                            <span data-i18n="ai.vibe">ใช้ร่วมพัฒนาโปรเจกต์ VibeQuickPDF</span>
                         </div>
                     </li>
                     <li class="resume__skill-item">
                         <span class="resume__skill-dot"></span>
                         <div>
-                            <strong>Gemini Hydrogen &amp; Neon</strong>
-                            <span>ใช้ร่วมพัฒนาโปรเจกต์ KaizerVibe และ Colorlay Studio</span>
+                            <strong>Gemini 4 Hydrogen &amp; Neon</strong>
+                            <span data-i18n="ai.gemini">ใช้ร่วมพัฒนาโปรเจกต์ KaizerVibe, Colorlay Studio และ
+                                docs-4-agent</span>
+                        </div>
+                    </li>
+                    <li class="resume__skill-item">
+                        <span class="resume__skill-dot"></span>
+                        <div>
+                            <strong>Claude Opus 5.5 - 5.6 & Sonnet 5.5 - 5.6</strong>
+                            <span data-i18n="ai.claude">ใช้ร่วมพัฒนาโปรเจกต์ KaizerVibe, และ docs-4-agent</span>
                         </div>
                     </li>
                 </ul>
@@ -374,26 +455,30 @@
 
         <!-- ── Education ── -->
         <section class="resume__section">
-            <h2 class="resume__section-title">การศึกษา</h2>
+            <h2 class="resume__section-title" data-i18n="section.education">การศึกษา</h2>
             <ol class="education-list">
                 <li class="education-item">
-                    <span class="education-item__stage">ประถมศึกษา</span>
+                    <span class="education-item__stage" data-i18n="edu.primary.stage">ประถมศึกษา</span>
                     <div class="education-item__body">
-                        <strong class="education-item__school">โรงเรียนธัญวิทย์</strong>
+                        <strong class="education-item__school" data-i18n="edu.primary.school">โรงเรียนธัญวิทย์</strong>
                     </div>
                 </li>
                 <li class="education-item">
-                    <span class="education-item__stage">มัธยมศึกษา</span>
+                    <span class="education-item__stage" data-i18n="edu.secondary.stage">มัธยมศึกษา</span>
                     <div class="education-item__body">
-                        <strong class="education-item__school">โรงเรียนปทุมวิไล</strong>
-                        <span class="education-item__detail">โครงการห้องเรียนพิเศษ MEP &amp; ICEP</span>
+                        <strong class="education-item__school"
+                            data-i18n="edu.secondary.school">โรงเรียนปทุมวิไล</strong>
+                        <span class="education-item__detail" data-i18n="edu.secondary.detail">โครงการห้องเรียนพิเศษ MEP
+                            &amp; ICEP</span>
                     </div>
                 </li>
                 <li class="education-item education-item--current">
-                    <span class="education-item__stage">ปริญญาตรี</span>
+                    <span class="education-item__stage" data-i18n="edu.bachelor.stage">ปริญญาตรี</span>
                     <div class="education-item__body">
-                        <strong class="education-item__school">มหาวิทยาลัยรังสิต</strong>
-                        <span class="education-item__detail">สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี</span>
+                        <strong class="education-item__school"
+                            data-i18n="edu.bachelor.school">มหาวิทยาลัยรังสิต</strong>
+                        <span class="education-item__detail"
+                            data-i18n="edu.bachelor.detail">สาขาวิชานวัตกรรมดิจิทัลเทคโนโลยี</span>
                     </div>
                 </li>
             </ol>
@@ -417,7 +502,7 @@
         </figure>
     </div>
 
-    <script src="script.js?v=2" defer></script>
+    <script src="script.js?v=4" defer></script>
 
 </body>
 
